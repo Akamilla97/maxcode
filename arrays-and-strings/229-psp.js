@@ -14,13 +14,13 @@
 // }
 
 
-
+// O(1) space
+// O(n) time
 function isValidParentheses(str) {
-    const arrays = str.split("");
     let count = 0;
 
-    for(let i = 0; i < arrays.length; i++){
-        if(arrays[i] === "("){
+    for(let i = 0; i < str.length; i++){
+        if(str[i] === "("){
             count++;
         } else {
             count--;
